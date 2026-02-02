@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: radial-gradient(circle at top, #1e1b18, #141210 65%);
+  color: #e6ddd4;
+  padding: 48px 32px;
+}
+
+
+.main-heading {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.main-heading h1 {
+  font-size: 46px;
+  margin-bottom: 10px;
+}
+
+.main-heading p {
+  font-size: 18px;
+  color: rgb(140,102,81);
+}
+
+.game {
+  max-width: 900px;
+  margin: 0 auto 90px auto;
+}
+
+.game-info {
+  background: linear-gradient(180deg, #2a2521, #1f1b18);
+  border-left: 6px solid #8b3a2f;
+  border-radius: 14px;
+  padding: 28px 32px;
+  margin-bottom: 36px;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.04);
+}
+
+
+.game-info h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.gameplay {
+  line-height: 1.5;
+}
+
+.genres {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+}
+
+.genres span {
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(139,58,47,0.15);
+  border: 1px solid rgba(139,58,47,0.5);
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  color: #f1e8df;
+}
+
+
+.lore-text {
+  max-width: 780px;
+  margin: 0 auto 26px auto;
+  line-height: 1.75;
+  font-size: 16px;
+  color: #d6cfc8;
+}
+
+
+.lore-img {
+  width: 100%;
+  max-width: 520px;
+  display: block;
+  margin: 0 auto 22px auto;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: rgb(140,102,81);
+}
+
+.divider {
+  border: none;
+  height: 1px;
+  max-width: 700px;
+  margin: 90px auto;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(200,120,100,0.5),
+    transparent
+  );
+}
+.game:nth-of-type(1) .game-info {
+  border-left-color: #8b3a2f; /* Pressure */
+}
+
+.game:nth-of-type(2) .game-info {
+  border-left-color: #4a6b4f; /* Forest */
+}
+
