@@ -10,25 +10,25 @@ body {
   padding: 48px 32px;
 }
 
-
 .main-heading {
   text-align: center;
   margin-bottom: 80px;
 }
 
 .main-heading h1 {
-  font-size: 46px;
+  font-size: clamp(2rem, 5vw, 2.875rem);
   margin-bottom: 10px;
 }
 
 .main-heading p {
   font-size: 18px;
-  color: rgb(140,102,81);
+  line-height: 1.6;
+  color: rgb(180, 142, 121);
 }
 
 .game {
   max-width: 900px;
-  margin: 0 auto 90px auto;
+  margin: 0 auto 90px;
 }
 
 .game-info {
@@ -40,19 +40,19 @@ body {
   box-shadow: inset 0 0 0 1px rgba(255,255,255,0.04);
 }
 
-
 .game-info h2 {
   font-size: 28px;
-  margin-bottom: 10px;
+  margin: 0 0 10px;
 }
 
 .gameplay {
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
 .genres {
   margin-top: 14px;
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
 }
 
@@ -66,28 +66,27 @@ body {
   color: #f1e8df;
 }
 
-
 .lore-text {
   max-width: 780px;
-  margin: 0 auto 26px auto;
+  margin: 0 auto 26px;
   line-height: 1.75;
   font-size: 16px;
   color: #d6cfc8;
 }
 
-
 .lore-img {
   width: 100%;
   max-width: 520px;
   display: block;
-  margin: 0 auto 22px auto;
+  height: auto;
+  margin: 0 auto 22px;
   border-radius: 10px;
 }
 
 footer {
   text-align: center;
   font-size: 14px;
-  color: rgb(140,102,81);
+  color: rgb(180, 142, 121);
 }
 
 .divider {
@@ -95,18 +94,44 @@ footer {
   height: 1px;
   max-width: 700px;
   margin: 90px auto;
-  background: linear-gradient(
-    to right,
-    transparent,
-    rgba(200,120,100,0.5),
-    transparent
-  );
+  background: linear-gradient(to right, transparent, rgba(200,120,100,0.5), transparent);
 }
+
 .game:nth-of-type(1) .game-info {
-  border-left-color: #8b3a2f; /* Pressure */
+  border-left-color: #8b3a2f;
 }
 
 .game:nth-of-type(2) .game-info {
-  border-left-color: #4a6b4f; /* Forest */
+  border-left-color: #4a6b4f;
 }
 
+:focus-visible {
+  outline: 3px solid #d9a58f;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 32px 18px;
+  }
+
+  .main-heading {
+    margin-bottom: 48px;
+  }
+
+  .game {
+    margin-bottom: 56px;
+  }
+
+  .game-info {
+    padding: 22px 20px;
+  }
+
+  .game-info h2 {
+    font-size: 24px;
+  }
+
+  .divider {
+    margin: 56px auto;
+  }
+}
